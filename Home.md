@@ -4,7 +4,10 @@ Cardinal+ is based off CardinalPGM by twizmwazin!
 
 ## To-do
 
-* [ ] Boss bar
-* [ ] Git intergration
+* [x] Boss bar
 * [ ] KOTH
 * [ ] Translate regions
+* [ ] 1.7
+
+### Possible To-dos (feel free to make a PR with these features!)
+* [ ] Git integration
